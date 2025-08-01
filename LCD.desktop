@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=LCD
+Comment=My comment
+Icon=/usr/share/pixmaps/openbox.xpm
+Exec=lxterminal --working-directory=/home/JuanPi/LCD-show/ -e sudo ./LCD35-show
+Type=Application
+Encoding=UTF-8
+Terminal=true
+Categories=None;

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=HDMI
+Comment=My comment
+Icon=/usr/share/pixmaps/openbox.xpm
+Exec=lxterminal --working-directory=/home/JuanPi/LCD-show/ -e sudo ./LCD-hdmi
+Type=Application
+StartupNotify=false
+Encoding=UTF-8
+Terminal=true
+Categories=None;
